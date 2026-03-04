@@ -1,4 +1,4 @@
-/* Background */
+
 body {
   margin: 0;
   font-family: 'Poppins', sans-serif;
@@ -9,7 +9,7 @@ body {
   height: 100vh;
 }
 
-/* Main Container */
+
 .container {
   background: white;
   padding: 30px;
@@ -19,20 +19,19 @@ body {
   text-align: center;
 }
 
-/* Title */
 h1 {
   margin-bottom: 20px;
   color: #333;
 }
 
-/* Form */
+
 form {
   display: flex;
   gap: 10px;
   margin-bottom: 20px;
 }
 
-/* Input */
+
 input {
   flex: 1;
   padding: 10px;
@@ -46,7 +45,7 @@ input:focus {
   border-color: #667eea;
 }
 
-/* Add / Update Button */
+
 form button {
   padding: 10px 15px;
   border: none;
@@ -61,7 +60,7 @@ form button:hover {
   background: #5563c1;
 }
 
-/* Note Card */
+
 .note {
   background: #f8f9ff;
   padding: 12px;
@@ -84,7 +83,7 @@ form button:hover {
   color: #333;
 }
 
-/* Buttons inside note */
+
 .note button {
   margin-left: 5px;
   padding: 6px 10px;
